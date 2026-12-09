@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 09:19",
+  "updated_at": "2026-12-09 12:01",
   "lines": [
     {
       "id": "gengen",
       "name": "ゲンゲン",
-      "remaining_gb": 19.2,
-      "used_gb": 0.8,
-      "total_gb": 20.0,
+      "remaining_gb": 19.08,
+      "used_gb": 0.91,
+      "total_gb": 19.99,
       "contract_gb": 10.0
     },
     {
