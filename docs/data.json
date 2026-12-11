@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11 12:01",
+  "updated_at": "2026-12-11 19:01",
   "lines": [
     {
       "id": "gengen",
       "name": "ゲンゲン",
-      "remaining_gb": 18.98,
-      "used_gb": 1.01,
-      "total_gb": 19.99,
+      "remaining_gb": 18.88,
+      "used_gb": 1.12,
+      "total_gb": 20.0,
       "contract_gb": 10.0
     },
     {
       "id": "runa",
       "name": "瑠夏",
-      "remaining_gb": 7.05,
-      "used_gb": 1.5,
-      "total_gb": 8.55,
+      "remaining_gb": 6.92,
+      "used_gb": 1.62,
+      "total_gb": 8.54,
       "contract_gb": 5.0
     },
     {
